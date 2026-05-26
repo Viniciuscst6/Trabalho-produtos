@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --btn-bg: #EEEBE4;
+    --btn-active: #161616;
+    --btn-text: #f8f8f8;
+    --colecao: #636363;
+}
+
+html {
+    font-family: "DM Sans", sans-serif;
+}
+
+button {
+    border: 0;
+    cursor: pointer;
+}
+
+.inicio {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    padding: 80px 0;
+}
+
+.inicio .colecao {
+    gap: 16px;
+    padding-top: 96px;
+
+    color: var(--colecao);
+}
+
+.colecao {
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.titulo {
+    font-size: 36px;
+}
+
+.subtitulo {
+    font-size: 16px;
+    padding-top: 12px;
+    max-width: 400px;
+
+
+    color: var(--colecao);
+
+}
+
+.botoes {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    margin-top: 48px;
+}
+
+.botoes .btn {
+    height: 40px;
+    background-color: var(--btn-bg);
+    border-radius: 20px;
+    padding: 0 16px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-weight: 500;
+    font-size: 14px;
+
+    transition: all 0.5s;
+}
+
+
+.botoes .btn:hover {
+    filter: brightness(0.9);
+}
+
+
+.botoes .btn:nth-child(1) {
+    background-color: var(--btn-active);
+    color: var(--btn-text);
+}
